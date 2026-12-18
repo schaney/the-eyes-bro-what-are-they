@@ -1,3 +1,9 @@
+breaking news i guess lol: https://youtu.be/CfcJBvDNEjk?si=TJlnccJ6bIt8LxRm
+
+haven't watched it yet, but i was just going to bed. we'll see what kind of
+solution it is later. for now, i sleep.
+
+
 _t h e   n a v i g a t i o n   s e c t i o n_
 * todo: insert quote of the day widget here. surely that exists?
 
